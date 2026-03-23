@@ -1,0 +1,65 @@
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+python-multipart>=0.0.6
+llama-index>=0.10.0
+llama-index-vector-stores-pinecone
+llama-index-llms-openai
+llama-index-llms-groq
+llama-index-embeddings-huggingface
+python-dotenv>=1.0.0
+pinecone-client>=3.0.0
+groq>=0.4.0
+sentence-transformers>=2.2.0
+
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+groq==0.4.2
+python-dotenv==1.0.0
+pydantic==2.5.3
+colorama==0.4.6
+requests==2.31.0
+
+# Core FastAPI
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Database
+motor
+beanie
+pymongo
+
+# Vector Store
+pinecone-client
+
+# LlamaIndex Core
+llama-index
+llama-index-vector-stores-pinecone
+llama-index-embeddings-huggingface
+llama-index-llms-groq
+
+# AI/ML
+sentence-transformers
+groq
+
+# PDF Parsing
+llama-parse
+
+# ArXiv
+arxiv
+
+# Utilities
+python-dotenv
+pydantic
+pydantic-settings
+loguru
+aiofiles
+
+# Redis
+redis
+celery
+
+# Testing
+pytest
+pytest-asyncio
+httpx
